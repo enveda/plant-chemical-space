@@ -16,7 +16,7 @@ s3fs==2023.1.0
 rdkit==2022.9.1
 requests-cache==0.9.8
 seaborn==0.12.2
-scikit-learn==1.2.1
+scikit-learn==1.5.0
 scipy==1.10.0
 sklearn==0.0.post1
 tqdm==4.64.1
